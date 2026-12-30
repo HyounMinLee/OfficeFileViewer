@@ -1,7 +1,7 @@
 {
   "name": "OfficeViewer",
   "short_name": "OfficeViewer",
-  "description": "Excel, PowerPoint, Word 보기와 PDF 변환",
+  "description": "Excel, PowerPoint, Word, 한글 보기와 PDF 변환",
   "lang": "ko",
   "id": "./",
   "start_url": "./",
